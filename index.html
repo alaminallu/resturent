@@ -1,1 +1,279 @@
 
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>খাবার বাড়ি - প্রিমিয়াম রেস্টুরেন্ট</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Hind Siliguri', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(10px);
+        }
+        .hero-pattern {
+            background-color: #fff9f5;
+            background-image: radial-gradient(#f973161a 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+        .food-card:hover img {
+            transform: scale(1.1) rotate(2deg);
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 glass-nav border-b border-orange-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex items-center">
+                    <span class="text-3xl font-bold bg-gradient-to-r from-orange-600 to-red-600 bg-clip-text text-transparent">খাবার বাড়ি</span>
+                </div>
+                <div class="hidden md:flex space-x-8 text-lg font-medium">
+                    <a href="#" class="text-orange-600">হোম</a>
+                    <a href="#menu" class="hover:text-orange-600 transition">মেনু</a>
+                    <a href="#special" class="hover:text-orange-600 transition">স্পেশাল</a>
+                    <a href="#contact" class="hover:text-orange-600 transition">যোগাযোগ</a>
+                </div>
+                <div>
+                    <button class="bg-orange-600 text-white px-6 py-2.5 rounded-full font-bold shadow-lg shadow-orange-200 hover:bg-orange-700 transition-all active:scale-95">অর্ডার করুন</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative pt-32 pb-20 hero-pattern overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 text-center md:text-left z-10">
+                <span class="inline-block px-4 py-1 rounded-full bg-orange-100 text-orange-600 font-bold text-sm mb-6 uppercase tracking-wider">সেরা স্বাদের নিশ্চয়তা</span>
+                <h1 class="text-5xl md:text-7xl font-extrabold leading-tight text-slate-900 mb-6">
+                    আসল স্বাদের <br> <span class="text-orange-600 italic">ঐতিহ্যবাহী</span> ডাইনিং
+                </h1>
+                <p class="text-lg text-slate-600 mb-10 max-w-lg">
+                    তাজা উপকরণ এবং আমাদের দক্ষ শেফের নিপুণ হাতের ছোঁয়ায় তৈরি প্রতিটি ডিশ আপনাকে দেবে এক অনন্য খাবারের অভিজ্ঞতা।
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+                    <a href="#menu" class="px-8 py-4 bg-slate-900 text-white rounded-2xl font-bold text-lg hover:bg-slate-800 transition shadow-xl">মেনু দেখুন</a>
+                    <div class="flex items-center gap-3 px-6 py-4 bg-white rounded-2xl shadow-sm border border-slate-100 cursor-pointer hover:shadow-md transition">
+                        <div class="w-10 h-10 bg-green-100 rounded-full flex items-center justify-center text-green-600">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+                        </div>
+                        <span class="font-bold">আমাদের গল্প</span>
+                    </div>
+                </div>
+            </div>
+            <div class="md:w-1/2 mt-16 md:mt-0 relative">
+                <div class="absolute inset-0 bg-orange-400 rounded-full filter blur-[80px] opacity-20 animate-pulse"></div>
+                <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1000&q=80" alt="Platter" class="relative z-10 w-full rounded-[40px] shadow-2xl rotate-2 hover:rotate-0 transition-transform duration-700">
+                <!-- Floating Info Badge -->
+                <div class="absolute -bottom-6 -left-6 z-20 bg-white p-4 rounded-2xl shadow-xl flex items-center gap-4 border border-orange-50">
+                   <div class="bg-orange-500 text-white p-3 rounded-xl font-bold italic text-2xl">4.9</div>
+                   <div>
+                       <p class="font-bold text-slate-800">৫০০০+ রিভিউ</p>
+                       <p class="text-xs text-slate-500">গুগল ম্যাপস রেটিং</p>
+                   </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Categories -->
+    <section class="py-12 bg-white">
+        <div class="max-w-7xl mx-auto px-4 flex overflow-x-auto pb-4 gap-6 no-scrollbar">
+            <button class="flex-shrink-0 px-8 py-3 bg-orange-600 text-white rounded-full font-bold shadow-md">সব খাবার</button>
+            <button class="flex-shrink-0 px-8 py-3 bg-slate-100 text-slate-600 rounded-full font-bold hover:bg-orange-50 hover:text-orange-600 transition">মেইন ডিশ</button>
+            <button class="flex-shrink-0 px-8 py-3 bg-slate-100 text-slate-600 rounded-full font-bold hover:bg-orange-50 hover:text-orange-600 transition">বারবিকিউ</button>
+            <button class="flex-shrink-0 px-8 py-3 bg-slate-100 text-slate-600 rounded-full font-bold hover:bg-orange-50 hover:text-orange-600 transition">মিষ্টান্ন</button>
+            <button class="flex-shrink-0 px-8 py-3 bg-slate-100 text-slate-600 rounded-full font-bold hover:bg-orange-50 hover:text-orange-600 transition">পানীয়</button>
+        </div>
+    </section>
+
+    <!-- Menu Grid -->
+    <section id="menu" class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-end mb-12">
+                <div>
+                    <h2 class="text-3xl font-bold text-slate-900 mb-2 underline decoration-orange-500 decoration-4 underline-offset-8">আমাদের সেরা মেনু</h2>
+                    <p class="text-slate-500">আপনার পছন্দের খাবারগুলো আজই বাছাই করুন</p>
+                </div>
+                <a href="#" class="text-orange-600 font-bold hover:underline">সবগুলো দেখুন →</a>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+                <!-- Food Item 1 -->
+                <div class="food-card bg-white rounded-[32px] overflow-hidden shadow-sm border border-slate-100 hover:shadow-2xl hover:-translate-y-2 transition-all duration-300">
+                    <div class="relative overflow-hidden h-64">
+                        <img src="https://images.unsplash.com/photo-1512152272829-e3139592d56f?auto=format&fit=crop&w=600&q=80" alt="Burger" class="w-full h-full object-cover transition-transform duration-500">
+                        <div class="absolute top-4 right-4 bg-white/90 backdrop-blur px-3 py-1 rounded-full text-xs font-bold text-orange-600">নতুন</div>
+                    </div>
+                    <div class="p-8">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-xl font-bold text-slate-900">চিকেন প্যাটি বার্গার</h3>
+                            <span class="text-xl font-bold text-orange-600">৳২৪০</span>
+                        </div>
+                        <p class="text-slate-500 text-sm mb-6 leading-relaxed">নরম বান, জুসি চিকেন প্যাটি আর আমাদের স্পেশাল মেয়োনিজ সস।</p>
+                        <button class="w-full py-3.5 border-2 border-slate-100 rounded-2xl font-bold hover:bg-orange-600 hover:text-white hover:border-orange-600 transition">অর্ডার করুন</button>
+                    </div>
+                </div>
+
+                <!-- Food Item 2 -->
+                <div class="food-card bg-white rounded-[32px] overflow-hidden shadow-sm border border-slate-100 hover:shadow-2xl hover:-translate-y-2 transition-all duration-300">
+                    <div class="relative overflow-hidden h-64">
+                        <img src="https://images.unsplash.com/photo-1594007654729-407eedc4be65?auto=format&fit=crop&w=600&q=80" alt="Pizza" class="w-full h-full object-cover transition-transform duration-500">
+                        <div class="absolute top-4 right-4 bg-red-600 px-3 py-1 rounded-full text-xs font-bold text-white">জনপ্রিয়</div>
+                    </div>
+                    <div class="p-8">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-xl font-bold text-slate-900">পেপারনি পিৎজা</h3>
+                            <span class="text-xl font-bold text-orange-600">৳৫৮০</span>
+                        </div>
+                        <p class="text-slate-500 text-sm mb-6 leading-relaxed">ইতালিয়ান স্টাইল থিন ক্রাস্ট পিৎজা সাথে প্রচুর চিজ ও পেপারনি।</p>
+                        <button class="w-full py-3.5 border-2 border-slate-100 rounded-2xl font-bold hover:bg-orange-600 hover:text-white hover:border-orange-600 transition">অর্ডার করুন</button>
+                    </div>
+                </div>
+
+                <!-- Food Item 3 -->
+                <div class="food-card bg-white rounded-[32px] overflow-hidden shadow-sm border border-slate-100 hover:shadow-2xl hover:-translate-y-2 transition-all duration-300">
+                    <div class="relative overflow-hidden h-64">
+                        <img src="https://images.unsplash.com/photo-1544124499-58912cbddaad?auto=format&fit=crop&w=600&q=80" alt="Pasta" class="w-full h-full object-cover transition-transform duration-500">
+                    </div>
+                    <div class="p-8">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-xl font-bold text-slate-900">হোয়াইট সস পাস্তা</h3>
+                            <span class="text-xl font-bold text-orange-600">৳৩৫০</span>
+                        </div>
+                        <p class="text-slate-500 text-sm mb-6 leading-relaxed">ক্রিমি হোয়াইট সস এবং মাশরুম দিয়ে তৈরি অথেন্টিক পাস্তা।</p>
+                        <button class="w-full py-3.5 border-2 border-slate-100 rounded-2xl font-bold hover:bg-orange-600 hover:text-white hover:border-orange-600 transition">অর্ডার করুন</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Review Section -->
+    <section class="py-20 bg-orange-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-slate-900 mb-4 tracking-tight">আমাদের গ্রাহকদের ভালোবাসা</h2>
+                <div class="w-20 h-1.5 bg-orange-500 mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Review Card 1 -->
+                <div class="bg-white p-8 rounded-[32px] shadow-sm hover:shadow-xl transition-all duration-300 border border-orange-100 relative">
+                    <div class="absolute top-8 right-8 text-orange-100">
+                        <svg class="w-12 h-12 fill-current" viewBox="0 0 24 24"><path d="M14.017 21L14.017 18C14.017 16.8954 14.9124 16 16.017 16H19.017V14H17.017C15.9124 14 15.017 13.1046 15.017 12V10C15.017 8.89543 15.9124 8 17.017 8H19.017V6C19.017 4.89543 18.1216 4 17.017 4H14.017V2H17.017C19.2261 2 21.017 3.79086 21.017 6V12C21.017 12.5523 20.5693 13 20.017 13H19.017V16C19.017 17.6569 17.6739 19 16.017 19H14.017V21ZM5.017 21L5.017 18C5.017 16.8954 5.91243 16 7.017 16H10.017V14H8.017C6.91243 14 6.017 13.1046 6.017 12V10C6.017 8.89543 6.91243 8 8.017 8H10.017V6C10.017 4.89543 9.12157 4 8.017 4H5.017V2H8.017C10.2261 2 12.017 3.79086 12.017 6V12C12.017 12.5523 11.5693 13 11.017 13H10.017V16C10.017 17.6569 8.67392 19 7.017 19H5.017V21Z"/></svg>
+                    </div>
+                    <div class="flex gap-1 text-orange-400 mb-6">
+                        <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                        <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                        <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                        <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                        <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                    </div>
+                    <p class="text-slate-600 mb-8 italic leading-relaxed">"এখানকার বার্গারটা আসলেই অসাধারণ! আমি এর আগে এতো জুসি এবং ফ্রেশ প্যাটি আর কোথাও খাইনি। সার্ভিসও খুব ফাস্ট।"</p>
+                    <div class="flex items-center gap-4">
+                        <img src="https://i.pravatar.cc/100?u=a1" class="w-12 h-12 rounded-full border-2 border-orange-500" alt="Avatar">
+                        <div>
+                            <h4 class="font-bold text-slate-900">রাকিব হাসান</h4>
+                            <p class="text-xs text-slate-500 font-medium tracking-wide uppercase">ঢাকা, ধানমন্ডি</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review Card 2 -->
+                <div class="bg-white p-8 rounded-[32px] shadow-sm hover:shadow-xl transition-all duration-300 border border-orange-100 relative">
+                    <div class="absolute top-8 right-8 text-orange-100">
+                        <svg class="w-12 h-12 fill-current" viewBox="0 0 24 24"><path d="M14.017 21L14.017 18C14.017 16.8954 14.9124 16 16.017 16H19.017V14H17.017C15.9124 14 15.017 13.1046 15.017 12V10C15.017 8.89543 15.9124 8 17.017 8H19.017V6C19.017 4.89543 18.1216 4 17.017 4H14.017V2H17.017C19.2261 2 21.017 3.79086 21.017 6V12C21.017 12.5523 20.5693 13 20.017 13H19.017V16C19.017 17.6569 17.6739 19 16.017 19H14.017V21ZM5.017 21L5.017 18C5.017 16.8954 5.91243 16 7.017 16H10.017V14H8.017C6.91243 14 6.017 13.1046 6.017 12V10C6.017 8.89543 6.91243 8 8.017 8H10.017V6C10.017 4.89543 9.12157 4 8.017 4H5.017V2H8.017C10.2261 2 12.017 3.79086 12.017 6V12C12.017 12.5523 11.5693 13 11.017 13H10.017V16C10.017 17.6569 8.67392 19 7.017 19H5.017V21Z"/></svg>
+                    </div>
+                    <div class="flex gap-1 text-orange-400 mb-6">
+                        <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                        <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                        <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                        <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                        <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                    </div>
+                    <p class="text-slate-600 mb-8 italic leading-relaxed">"পিৎজা লাভারদের জন্য এটি স্বর্গ! চিজের মান এবং টপিংসগুলো ছিল চমৎকার। আমাদের ফ্যামিলি ডিনার টা অনেক স্পেশাল ছিল।"</p>
+                    <div class="flex items-center gap-4">
+                        <img src="https://i.pravatar.cc/100?u=a2" class="w-12 h-12 rounded-full border-2 border-orange-500" alt="Avatar">
+                        <div>
+                            <h4 class="font-bold text-slate-900">সুমাইয়া আক্তার</h4>
+                            <p class="text-xs text-slate-500 font-medium tracking-wide uppercase">ঢাকা, উত্তরা</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review Card 3 -->
+                <div class="bg-white p-8 rounded-[32px] shadow-sm hover:shadow-xl transition-all duration-300 border border-orange-100 relative">
+                    <div class="absolute top-8 right-8 text-orange-100">
+                        <svg class="w-12 h-12 fill-current" viewBox="0 0 24 24"><path d="M14.017 21L14.017 18C14.017 16.8954 14.9124 16 16.017 16H19.017V14H17.017C15.9124 14 15.017 13.1046 15.017 12V10C15.017 8.89543 15.9124 8 17.017 8H19.017V6C19.017 4.89543 18.1216 4 17.017 4H14.017V2H17.017C19.2261 2 21.017 3.79086 21.017 6V12C21.017 12.5523 20.5693 13 20.017 13H19.017V16C19.017 17.6569 17.6739 19 16.017 19H14.017V21ZM5.017 21L5.017 18C5.017 16.8954 5.91243 16 7.017 16H10.017V14H8.017C6.91243 14 6.017 13.1046 6.017 12V10C6.017 8.89543 6.91243 8 8.017 8H10.017V6C10.017 4.89543 9.12157 4 8.017 4H5.017V2H8.017C10.2261 2 12.017 3.79086 12.017 6V12C12.017 12.5523 11.5693 13 11.017 13H10.017V16C10.017 17.6569 8.67392 19 7.017 19H5.017V21Z"/></svg>
+                    </div>
+                    <div class="flex gap-1 text-orange-400 mb-6">
+                        <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                        <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                        <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                        <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                        <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                    </div>
+                    <p class="text-slate-600 mb-8 italic leading-relaxed">"খাবারের স্বাদ তো বটেই, এখানকার এমবিয়েন্সটাও চমৎকার। বন্ধুদের সাথে সময় কাটানোর জন্য ধানমন্ডিতে এটি আমার প্রিয় রেস্টুরেন্ট।"</p>
+                    <div class="flex items-center gap-4">
+                        <img src="https://i.pravatar.cc/100?u=a3" class="w-12 h-12 rounded-full border-2 border-orange-500" alt="Avatar">
+                        <div>
+                            <h4 class="font-bold text-slate-900">তানভীর আহমেদ</h4>
+                            <p class="text-xs text-slate-500 font-medium tracking-wide uppercase">ঢাকা, বনানী</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="bg-slate-900 text-white pt-20 pb-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-4 gap-12">
+            <div class="col-span-1 md:col-span-2">
+                <span class="text-3xl font-bold text-orange-500 mb-6 block">খাবার বাড়ি</span>
+                <p class="text-slate-400 max-w-sm mb-8">আমাদের লক্ষ্য হলো কাস্টমারদের সেরা মানের খাবার এবং অসাধারণ ডাইনিং অভিজ্ঞতা প্রদান করা। আমাদের সাথে থাকুন আপনার প্রতিদিনের খাবারে।</p>
+                <div class="flex gap-4">
+                    <div class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center cursor-pointer hover:bg-orange-600 transition">fb</div>
+                    <div class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center cursor-pointer hover:bg-orange-600 transition">in</div>
+                    <div class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center cursor-pointer hover:bg-orange-600 transition">yt</div>
+                </div>
+            </div>
+            <div>
+                <h4 class="text-lg font-bold mb-6">গুরুত্বপূর্ণ লিঙ্ক</h4>
+                <ul class="space-y-4 text-slate-400">
+                    <li><a href="#" class="hover:text-white transition">আমাদের সম্পর্কে</a></li>
+                    <li><a href="#" class="hover:text-white transition">গোপনীয়তা নীতি</a></li>
+                    <li><a href="#" class="hover:text-white transition">রিজার্ভেশন</a></li>
+                    <li><a href="#" class="hover:text-white transition">ব্লগ</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-lg font-bold mb-6">যোগাযোগ</h4>
+                <p class="text-slate-400 mb-2">বাড়ি ১০, রোড ৫, ধানমন্ডি, ঢাকা</p>
+                <p class="text-slate-400 mb-2">+৮৮০ ১৭০০-০০০০০০</p>
+                <p class="text-slate-400">hello@khabarbarir.com</p>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 mt-20 pt-8 border-t border-slate-800 text-center text-slate-500 text-sm">
+            © ২০২৪ খাবার বাড়ি রেস্টুরেন্ট। সর্বস্বত্ব সংরক্ষিত।
+        </div>
+    </footer>
+
+</body>
+</html>
